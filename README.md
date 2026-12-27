@@ -73,3 +73,19 @@ Phaser 3 is used for the game framework. External resources are credited to thei
 
 ## License
 This project is licensed under the MIT License.
+
+
+## Screenshots
+Here are some screenshots from the game:
+
+![Gameplay 1](screenshots/gameplay-1.png)
+![Gameplay 2](screenshots/gameplay-2.png)
+![Gameplay 3](screenshots/gameplay-3.png)
+![Gameplay 4](screenshots/gameplay-4.png)
+![Gameplay 5](screenshots/gameplay-5.png)
+![Gameplay 6](screenshots/gameplay-6.png)
+![Gameplay 7](screenshots/gameplay-7.png)
+![Gameplay 8](screenshots/gameplay-8.png)
+![Gameplay 9](screenshots/gameplay-9.png)
+![Gameplay 10](screenshots/gameplay-10.png)
+
