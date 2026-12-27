@@ -52,14 +52,25 @@ cd Who-Calls-at-Midnight
 Start a local server:
 python3 -m http.server 8000
 
-Open the game in your browser:
-http://localhost:8000/Who%20Calls%20at%20Midnight.html
+Open the game in your browser: http://localhost:8000/
 
 ## Project Structure
 Who-Calls-at-Midnight/
-├── Who Calls at Midnight.html
+├── index.html
 ├── README.md
-└── LICENSE
+├── LICENSE
+├── screenshot.zip
+└── screenshots/
+    ├── gameplay-1.png
+    ├── gameplay-2.png
+    ├── gameplay-3.png
+    ├── gameplay-4.png
+    ├── gameplay-5.png
+    ├── gameplay-6.png
+    ├── gameplay-7.png
+    ├── gameplay-8.png
+    ├── gameplay-9.png
+    └── gameplay-10.png
 
 The game is currently contained in a single HTML file, including its CSS, JavaScript and embedded image assets.
 
